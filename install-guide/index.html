@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Install Guide — Aura Music | markiv.site</title>
+  <meta name="description" content="Step-by-step checklists and screenshots for macOS Gatekeeper, Windows SmartScreen, and Android APK installation." />
+  <meta name="theme-color" content="#0b0c0f" />
+  <link rel="icon" type="image/png" href="/assets/icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body data-page="guide">
+  <header id="site-header-mount"></header>
+
+  <main class="main-content container">
+    <section class="page-header">
+      <h1 class="page-title">Security &amp; Install Guide</h1>
+      <p class="lead">
+        Because builds are distributed directly outside app stores, follow the steps below if your OS asks to verify the installer.
+      </p>
+    </section>
+
+    <div class="filter-bar">
+      <div class="pill-tabs" role="tablist" aria-label="Operating system guide">
+        <button type="button" class="pill-tab active" data-guide-tab="macos" role="tab" aria-selected="true">macOS Gatekeeper</button>
+        <button type="button" class="pill-tab" data-guide-tab="windows" role="tab" aria-selected="false">Windows SmartScreen</button>
+        <button type="button" class="pill-tab" data-guide-tab="android" role="tab" aria-selected="false">Android Unknown Apps</button>
+      </div>
+      <a class="btn btn-secondary btn-sm" href="/downloads">Back to Downloads</a>
+    </div>
+
+    <section class="panel guide-panel active" data-guide-panel="macos">
+      <div>
+        <h2 style="font-size:1.4rem;margin-bottom:8px;">Allow Aura Music on macOS</h2>
+        <p style="font-size:14px;color:var(--text-secondary);">
+          Move Aura Music into Applications and clear the browser quarantine attribute if Gatekeeper prompts.
+        </p>
+
+        <div class="checklist">
+          <label class="check-item">
+            <input type="checkbox" data-step-id="mac_1" />
+            <div>
+              <strong>1. Move Aura Music.app into Applications</strong>
+              <p>Open <code>Aura-Music-macOS-AppleSilicon.dmg</code> and drag the icon into Applications.</p>
+            </div>
+          </label>
+          <label class="check-item">
+            <input type="checkbox" data-step-id="mac_2" />
+            <div>
+              <strong>2. System Settings → Privacy &amp; Security</strong>
+              <p>Open the app once, click Done, then click <strong>Open Anyway</strong> in Privacy &amp; Security.</p>
+            </div>
+          </label>
+          <label class="check-item">
+            <input type="checkbox" data-step-id="mac_3" />
+            <div>
+              <strong>3. Terminal Command (Fastest)</strong>
+              <p>Run this command if macOS continues showing the unidentified developer warning:</p>
+            </div>
+          </label>
+        </div>
+
+        <div class="cmd-box">
+          <code id="mac-xattr-cmd">xattr -cr /Applications/Aura\ Music.app</code>
+          <button type="button" class="btn btn-secondary btn-sm" data-copy-target="#mac-xattr-cmd">Copy</button>
+        </div>
+      </div>
+
+      <div class="showcase-frame" data-zoom-src="/assets/guides/macos-gatekeeper.png" data-zoom-caption="macOS Gatekeeper Guide">
+        <img src="/assets/guides/macos-gatekeeper.png" alt="macOS Gatekeeper Guide" />
+        <span class="zoom-chip">Enlarge</span>
+      </div>
+    </section>
+
+    <section class="panel guide-panel" data-guide-panel="windows">
+      <div>
+        <h2 style="font-size:1.4rem;margin-bottom:8px;">Allow Aura Music on Windows</h2>
+        <p style="font-size:14px;color:var(--text-secondary);">
+          Windows SmartScreen displays a prompt for newly built installers without an Enterprise EV certificate.
+        </p>
+
+        <div class="checklist">
+          <label class="check-item">
+            <input type="checkbox" data-step-id="win_1" />
+            <div>
+              <strong>1. Open Aura-Music-Windows-x64.exe</strong>
+              <p>Double-click the downloaded installer to open the SmartScreen dialog.</p>
+            </div>
+          </label>
+          <label class="check-item">
+            <input type="checkbox" data-step-id="win_2" />
+            <div>
+              <strong>2. Click "More info"</strong>
+              <p>Select <strong>More info</strong> beneath the title text.</p>
+            </div>
+          </label>
+          <label class="check-item">
+            <input type="checkbox" data-step-id="win_3" />
+            <div>
+              <strong>3. Click "Run anyway"</strong>
+              <p>Continue installation with the v1.0.3 audio engine.</p>
+            </div>
+          </label>
+        </div>
+      </div>
+
+      <div class="showcase-frame" data-zoom-src="/assets/guides/windows-smartscreen.png" data-zoom-caption="Windows SmartScreen Guide">
+        <img src="/assets/guides/windows-smartscreen.png" alt="Windows SmartScreen Guide" />
+        <span class="zoom-chip">Enlarge</span>
+      </div>
+    </section>
+
+    <section class="panel guide-panel" data-guide-panel="android">
+      <div>
+        <h2 style="font-size:1.4rem;margin-bottom:8px;">Install APK on Android</h2>
+        <p style="font-size:14px;color:var(--text-secondary);">
+          Enable sideloading from your browser or Files app once to install <code>Aura-Music-Android.apk</code>.
+        </p>
+
+        <div class="checklist">
+          <label class="check-item">
+            <input type="checkbox" data-step-id="and_1" />
+            <div>
+              <strong>1. Tap Aura-Music-Android.apk</strong>
+              <p>Open the APK from Downloads or Chrome notifications.</p>
+            </div>
+          </label>
+          <label class="check-item">
+            <input type="checkbox" data-step-id="and_2" />
+            <div>
+              <strong>2. Allow from this source</strong>
+              <p>Tap Settings when prompted and toggle Allow from this source on.</p>
+            </div>
+          </label>
+          <label class="check-item">
+            <input type="checkbox" data-step-id="and_3" />
+            <div>
+              <strong>3. Tap Install anyway (if prompted)</strong>
+              <p>Once installed, future updates download directly in Settings → Updates.</p>
+            </div>
+          </label>
+        </div>
+      </div>
+
+      <div class="showcase-frame" data-zoom-src="/assets/guides/android-install.png" data-zoom-caption="Android APK Install Guide">
+        <img src="/assets/guides/android-install.png" alt="Android APK Install Guide" />
+        <span class="zoom-chip">Enlarge</span>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer-mount"></footer>
+  <script src="/app.js"></script>
+</body>
+</html>

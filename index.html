@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aura Music — Native Audio Suite | markiv.site</title>
+  <meta name="description" content="Aura Music by Vikram Bhardwaj on markiv.site. Native macOS, Windows, and Android music apps with hardware EQ, synced lyrics, offline caching, and connected markiv.site tools." />
+  <meta name="theme-color" content="#0b0c0f" />
+  <link rel="icon" type="image/png" href="/assets/icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body data-page="home">
+  <header id="site-header-mount"></header>
+
+  <main class="main-content container">
+    <section class="hero-grid">
+      <div>
+        <h1 class="display">
+          Aura Music.<br />
+          Built for every device.
+        </h1>
+
+        <p class="lead">
+          Native playback engines for macOS Apple Silicon, Windows x64, and Android — unified with synced lyrics, a 5-band equalizer, offline downloads, and automatic updates from markiv.site.
+        </p>
+
+        <div class="hero-actions">
+          <a id="hero-primary-download" class="btn btn-primary" href="/downloads" target="_blank" rel="noopener">
+            <span id="hero-primary-label">Download Latest Build</span>
+          </a>
+          <a class="btn btn-secondary" href="/downloads">All Platforms</a>
+          <a class="btn btn-ghost" href="/install-guide">Setup Guide</a>
+        </div>
+
+        <div class="meta-line">
+          <span>Latest: <strong id="tele-version">v1.0.3 (macos)</strong></span>
+          <span>Size: <strong id="tele-size">115.5 MB</strong></span>
+          <span>Portfolio: <a href="/portfolio" style="color:var(--text-secondary);">Vikram Bhardwaj →</a></span>
+        </div>
+      </div>
+
+      <aside class="panel studio-deck" aria-label="Interactive Aura Music Player">
+        <div class="deck-topbar">
+          <span>Interactive Preview</span>
+          <span id="deck-os-badge">CoreAudio</span>
+        </div>
+
+        <div class="track-tabs" role="tablist" aria-label="Demo tracks">
+          <button type="button" class="track-tab active">
+            <strong>Blinding Lights</strong>
+            <span>The Weeknd</span>
+          </button>
+          <button type="button" class="track-tab">
+            <strong>Starboy</strong>
+            <span>The Weeknd</span>
+          </button>
+          <button type="button" class="track-tab">
+            <strong>Nightcall</strong>
+            <span>Kavinsky</span>
+          </button>
+        </div>
+
+        <div class="now-playing-box">
+          <div class="cover-art">
+            <img src="/assets/icon.png" alt="Track cover" />
+          </div>
+          <div class="track-meta">
+            <h3 id="deck-track-title">Blinding Lights</h3>
+            <p id="deck-track-artist">The Weeknd</p>
+          </div>
+          <button type="button" class="play-toggle" id="deck-play-btn" aria-label="Toggle playback">
+            <svg id="deck-play-icon" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
+          </button>
+        </div>
+
+        <div class="scrub-row">
+          <div class="scrub-bar" id="deck-scrub-bar" title="Click anywhere to seek">
+            <div class="scrub-fill" id="deck-scrub-fill"></div>
+          </div>
+          <div class="scrub-times">
+            <span id="deck-cur-time">1:12</span>
+            <span id="deck-tot-time">3:20</span>
+          </div>
+        </div>
+
+        <div class="lyrics-stage" id="deck-lyrics" aria-label="Synced lyrics preview"></div>
+
+        <div class="eq-box">
+          <div class="eq-head">
+            <span>5-Band Equalizer</span>
+            <div class="eq-presets">
+              <button type="button" class="eq-preset active" data-eq-preset="flat">Flat</button>
+              <button type="button" class="eq-preset" data-eq-preset="bass">Bass</button>
+              <button type="button" class="eq-preset" data-eq-preset="vocal">Vocal</button>
+              <button type="button" class="eq-preset" data-eq-preset="night">Night</button>
+            </div>
+          </div>
+          <div class="eq-sliders">
+            <div class="eq-band">
+              <input class="eq-slider" type="range" min="-8" max="8" value="0" aria-label="60Hz band" />
+              <b>0 dB</b>
+              <span>60Hz</span>
+            </div>
+            <div class="eq-band">
+              <input class="eq-slider" type="range" min="-8" max="8" value="0" aria-label="230Hz band" />
+              <b>0 dB</b>
+              <span>230Hz</span>
+            </div>
+            <div class="eq-band">
+              <input class="eq-slider" type="range" min="-8" max="8" value="0" aria-label="910Hz band" />
+              <b>0 dB</b>
+              <span>910Hz</span>
+            </div>
+            <div class="eq-band">
+              <input class="eq-slider" type="range" min="-8" max="8" value="0" aria-label="3.6kHz band" />
+              <b>0 dB</b>
+              <span>3.6kHz</span>
+            </div>
+            <div class="eq-band">
+              <input class="eq-slider" type="range" min="-8" max="8" value="0" aria-label="14kHz band" />
+              <b>0 dB</b>
+              <span>14kHz</span>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <h2>Explore markiv.site</h2>
+          <p>Downloads, setup walkthroughs, connected websites, portfolio, and contact details.</p>
+        </div>
+      </div>
+
+      <div class="grid-3">
+        <a href="/downloads" class="panel panel-interactive route-card">
+          <h3>Downloads &amp; Checksums</h3>
+          <p>Direct Google Drive builds for macOS, Windows, and Android with local SHA-256 verification.</p>
+          <span class="route-link-label">Open Downloads →</span>
+        </a>
+
+        <a href="/features" class="panel panel-interactive route-card">
+          <h3>Features &amp; Architecture</h3>
+          <p>Swift CoreAudio, C# + libmpv LocalStreamProxy, synced lyrics, and mobile screenshots.</p>
+          <span class="route-link-label">Explore Features →</span>
+        </a>
+
+        <a href="/install-guide" class="panel panel-interactive route-card">
+          <h3>Security &amp; Install Guide</h3>
+          <p>Visual steps and checklists for macOS Gatekeeper, Windows SmartScreen, and Android APK installs.</p>
+          <span class="route-link-label">Open Install Guide →</span>
+        </a>
+
+        <a href="/network" class="panel panel-interactive route-card">
+          <h3>markiv.site Network</h3>
+          <p>Connected websites including Aura Music Web Player, Air Share Pro, and RKGITM Portal.</p>
+          <span class="route-link-label">Browse Network →</span>
+        </a>
+
+        <a href="/portfolio" class="panel panel-interactive route-card">
+          <h3>Portfolio &amp; Certificates</h3>
+          <p>Vikram Bhardwaj's resume, B.Tech CSE academics, skills, AI/WebRTC projects, and TCS iON / Google certifications.</p>
+          <span class="route-link-label">View Portfolio →</span>
+        </a>
+
+        <a href="/about" class="panel panel-interactive route-card">
+          <h3>Creator &amp; Contact</h3>
+          <p>Direct phone (+91 7309929051), email, GitHub, Instagram, and message composer.</p>
+          <span class="route-link-label">Get in Touch →</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer-mount"></footer>
+  <script src="/app.js"></script>
+</body>
+</html>

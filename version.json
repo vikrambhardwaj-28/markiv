@@ -1,0 +1,41 @@
+{
+  "appName": "Aura Music",
+  "website": "https://markiv.site",
+  "updatedAt": "2026-12-03T17:38:00+05:30",
+  "platforms": {
+    "macos": {
+      "version": "1.0.3",
+      "tag": "v1.0.3",
+      "assetName": "Aura-Music-macOS-AppleSilicon.dmg",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1RFPpfuVFhtYrFdlXHgHWHcCdrNTjpcfL&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1RFPpfuVFhtYrFdlXHgHWHcCdrNTjpcfL/view?usp=sharing",
+      "pageUrl": "https://markiv.site/#downloads",
+      "sizeBytes": 121134354,
+      "sha256": "b355150729dd47549ff7dc5b548aee7fc3e9b4160feca4a1b769c9506ff1842b",
+      "releaseNotes": "Liquid Glass Desktop UI, native Swift CoreAudio + 5-band EQ daemon, synced lyrics, offline downloads, and markiv.site auto-updates."
+    },
+    "windows": {
+      "version": "1.0.3",
+      "tag": "v1.0.3",
+      "assetName": "Aura-Music-Windows-x64.exe",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1sgSNaICDEGeh_6EZODE_0vsp6_rRP5iT&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1sgSNaICDEGeh_6EZODE_0vsp6_rRP5iT/view?usp=sharing",
+      "pageUrl": "https://markiv.site/#downloads",
+      "sizeBytes": 158453248,
+      "sha256": "9e591d37de5856f8ed65deb5998246f143aa5a61855fdce561638087e3609398",
+      "releaseNotes": "Liquid Glass Desktop UI, native C# + libmpv WASAPI engine with LocalStreamProxy, 5-band EQ, synced lyrics, and markiv.site auto-updates."
+    },
+    "android": {
+      "version": "2.1.9",
+      "versionCode": 155,
+      "tag": "v2.1.9",
+      "assetName": "Aura-Music-Android.apk",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1BKB-_Hy063GAnOHfNya-5QeKCdUbjyJ1&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1BKB-_Hy063GAnOHfNya-5QeKCdUbjyJ1/view?usp=sharing",
+      "pageUrl": "https://markiv.site/#downloads",
+      "sizeBytes": 24410695,
+      "sha256": "40ed3c8c84068c145c0d8dc7c902454a79e0ac7505dd58abf1512dc33e14859d",
+      "releaseNotes": "Unified Aura Music branding, Liquid Glass in-app update banner, direct markiv.site APK updater, synced lyrics, Listen Together & Shazam recognition."
+    }
+  }
+}

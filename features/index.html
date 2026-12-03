@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Features — Aura Music | markiv.site</title>
+  <meta name="description" content="Explore Aura Music audio engine architecture, macOS CoreAudio daemon, Windows LocalStreamProxy, synced lyrics, and mobile UI screenshots." />
+  <meta name="theme-color" content="#0b0c0f" />
+  <link rel="icon" type="image/png" href="/assets/icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body data-page="features">
+  <header id="site-header-mount"></header>
+
+  <main class="main-content container">
+    <section class="page-header">
+      <h1 class="page-title">Features &amp; Architecture</h1>
+      <p class="lead">
+        Native system audio backends paired with synced lyrics, Listen Together rooms, and mobile track recognition.
+      </p>
+    </section>
+
+    <section class="panel engine-switcher">
+      <div>
+        <div class="pill-tabs" style="margin-bottom:16px">
+          <button type="button" class="pill-tab active" data-engine-tab="macos">macOS Engine</button>
+          <button type="button" class="pill-tab" data-engine-tab="windows">Windows Engine</button>
+          <button type="button" class="pill-tab" data-engine-tab="android">Android Engine</button>
+        </div>
+        <h2 id="engine-title" style="font-size:1.55rem;margin-bottom:10px">Swift CoreAudio &amp; Metal Daemon</h2>
+        <p id="engine-summary" style="font-size:14px;color:var(--text-secondary);margin-bottom:16px">
+          Native macOS daemon paired with a lightweight desktop shell for low-latency CoreAudio hardware output, 5-band EQ, and offline caching.
+        </p>
+        <ul class="spec-list" id="engine-specs">
+          <li>Apple Silicon native arm64 build</li>
+          <li>CoreAudio 5-band real-time EQ</li>
+          <li>Gatekeeper xattr one-line setup</li>
+          <li>Auto-updates via markiv.site/version.json</li>
+        </ul>
+      </div>
+
+      <div class="showcase-frame" data-zoom-src="/assets/features/desktop-showcase.png" data-zoom-caption="Aura Music Desktop — Player, Synced Lyrics &amp; 5-Band EQ">
+        <img src="/assets/features/desktop-showcase.png" alt="Aura Music Desktop Showcase" />
+        <span class="zoom-chip">Enlarge</span>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <h2>Key Capabilities</h2>
+        </div>
+        <div class="pill-tabs" role="tablist" aria-label="Filter features">
+          <button type="button" class="pill-tab active" data-feat-filter="all">All</button>
+          <button type="button" class="pill-tab" data-feat-filter="audio">Audio</button>
+          <button type="button" class="pill-tab" data-feat-filter="sync">Sync</button>
+          <button type="button" class="pill-tab" data-feat-filter="mobile">Mobile</button>
+        </div>
+      </div>
+
+      <div class="grid-3">
+        <article class="panel network-card feature-card" data-category="audio">
+          <h3>LocalStreamProxy Range Engine</h3>
+          <p style="font-size:13.5px;color:var(--text-secondary)">Proxies 1 MB HTTP range chunks locally so Windows libmpv playback runs smoothly without stream stalls.</p>
+        </article>
+        <article class="panel network-card feature-card" data-category="audio">
+          <h3>5-Band Equalizer</h3>
+          <p style="font-size:13.5px;color:var(--text-secondary)">Adjust 60Hz, 230Hz, 910Hz, 3.6kHz, and 14kHz bands on CoreAudio and WASAPI with preset profiles.</p>
+        </article>
+        <article class="panel network-card feature-card" data-category="sync">
+          <h3>Synced LRC Lyrics</h3>
+          <p style="font-size:13.5px;color:var(--text-secondary)">Line-by-line highlights matched to playback timestamps across desktop, Android, and aura-music.markiv.site.</p>
+        </article>
+        <article class="panel network-card feature-card" data-category="sync">
+          <h3>Listen Together Rooms</h3>
+          <p style="font-size:13.5px;color:var(--text-secondary)">Share rooms on aura-music.markiv.site/listen to listen in sync with friends.</p>
+        </article>
+        <article class="panel network-card feature-card" data-category="mobile">
+          <h3>Track Recognition</h3>
+          <p style="font-size:13.5px;color:var(--text-secondary)">Identify music playing nearby from the Android app and jump directly to playback.</p>
+        </article>
+        <article class="panel network-card feature-card" data-category="mobile">
+          <h3>Offline Mode &amp; Updates</h3>
+          <p style="font-size:13.5px;color:var(--text-secondary)">Cache tracks locally and get automatic release notifications via markiv.site/version.json.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <h2>Android Screenshots</h2>
+          <p>Click any screenshot to inspect full screen.</p>
+        </div>
+      </div>
+
+      <div class="shots-grid">
+        <figure class="panel panel-interactive shot-card" data-zoom-src="/assets/features/mobile-home.png" data-zoom-caption="Android Home Feed">
+          <img src="/assets/features/mobile-home.png" alt="Android Home screen" loading="lazy" />
+          <figcaption>Home Feed</figcaption>
+          <span>Quick Picks</span>
+        </figure>
+        <figure class="panel panel-interactive shot-card" data-zoom-src="/assets/features/mobile-player.png" data-zoom-caption="Now Playing Controls">
+          <img src="/assets/features/mobile-player.png" alt="Android Player screen" loading="lazy" />
+          <figcaption>Now Playing</figcaption>
+          <span>Artwork &amp; Queue</span>
+        </figure>
+        <figure class="panel panel-interactive shot-card" data-zoom-src="/assets/features/mobile-lyrics.png" data-zoom-caption="Synced LRC Lyrics">
+          <img src="/assets/features/mobile-lyrics.png" alt="Android Synced Lyrics" loading="lazy" />
+          <figcaption>Synced Lyrics</figcaption>
+          <span>Timestamp Track</span>
+        </figure>
+        <figure class="panel panel-interactive shot-card" data-zoom-src="/assets/features/mobile-recognize.png" data-zoom-caption="Track Recognition">
+          <img src="/assets/features/mobile-recognize.png" alt="Android Track Recognition" loading="lazy" />
+          <figcaption>Recognition</figcaption>
+          <span>Ambient Audio</span>
+        </figure>
+        <figure class="panel panel-interactive shot-card" data-zoom-src="/assets/features/mobile-together.png" data-zoom-caption="Listen Together">
+          <img src="/assets/features/mobile-together.png" alt="Android Listen Together" loading="lazy" />
+          <figcaption>Listen Together</figcaption>
+          <span>Shared Rooms</span>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer-mount"></footer>
+  <script src="/app.js"></script>
+</body>
+</html>

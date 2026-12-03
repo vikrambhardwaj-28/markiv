@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Downloads — Aura Music | markiv.site</title>
+  <meta name="description" content="Download official Aura Music builds for macOS Apple Silicon (.dmg), Windows x64 (.exe), and Android (.apk) with live SHA-256 verification." />
+  <meta name="theme-color" content="#0b0c0f" />
+  <link rel="icon" type="image/png" href="/assets/icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body data-page="downloads">
+  <header id="site-header-mount"></header>
+
+  <main class="main-content container">
+    <section class="page-header">
+      <h1 class="page-title">Downloads</h1>
+      <p class="lead">
+        Direct Google Drive builds synchronized with <code>https://markiv.site/version.json</code>.
+      </p>
+    </section>
+
+    <div class="filter-bar">
+      <div class="pill-tabs" role="tablist" aria-label="Filter installers by platform">
+        <button type="button" class="pill-tab active" data-dl-filter="all">All Platforms</button>
+        <button type="button" class="pill-tab" data-dl-filter="macos">macOS (.dmg)</button>
+        <button type="button" class="pill-tab" data-dl-filter="windows">Windows (.exe)</button>
+        <button type="button" class="pill-tab" data-dl-filter="android">Android (.apk)</button>
+      </div>
+      <a class="btn btn-secondary btn-sm" href="/install-guide">Install Guide →</a>
+    </div>
+
+    <section class="grid-3">
+      <article class="panel download-card" data-platform="macos">
+        <span class="rec-badge" hidden>Recommended</span>
+        <div class="dl-head">
+          <span class="dl-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg>
+          </span>
+          <div>
+            <h3>macOS</h3>
+            <span class="dl-arch">Apple Silicon • <span id="ver-macos">v1.0.3</span></span>
+          </div>
+        </div>
+        <ul class="spec-list">
+          <li>Native Swift CoreAudio + 5-band equalizer daemon</li>
+          <li>Synced lyrics, offline mode, and auto-updates</li>
+        </ul>
+        <div class="dl-meta">
+          <span id="meta-macos">Aura-Music-macOS-AppleSilicon.dmg • 115.5 MB</span>
+        </div>
+        <div class="dl-actions">
+          <a id="dl-macos" class="btn btn-primary" href="https://drive.usercontent.google.com/download?id=1RFPpfuVFhtYrFdlXHgHWHcCdrNTjpcfL&export=download&confirm=t" target="_blank" rel="noopener">
+            Download .dmg
+          </a>
+          <div class="dl-sublinks">
+            <a id="drive-macos" href="https://drive.google.com/file/d/1RFPpfuVFhtYrFdlXHgHWHcCdrNTjpcfL/view?usp=sharing" target="_blank" rel="noopener">Drive Preview ↗</a>
+            <button type="button" class="btn btn-ghost btn-sm" data-copy-sha="macos">Copy SHA-256</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="panel download-card" data-platform="windows">
+        <span class="rec-badge" hidden>Recommended</span>
+        <div class="dl-head">
+          <span class="dl-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 5l8-1.2v7.7H3z"/><path d="M13 3.5L21 2.3v9.2h-8z"/><path d="M3 13h8v7.5L3 19.3z"/><path d="M13 13h8v9l-8-1.2z"/></svg>
+          </span>
+          <div>
+            <h3>Windows</h3>
+            <span class="dl-arch">Windows 10 / 11 x64 • <span id="ver-windows">v1.0.3</span></span>
+          </div>
+        </div>
+        <ul class="spec-list">
+          <li>C# + libmpv WASAPI audio host &amp; 5-band EQ</li>
+          <li>1 MB chunked LocalStreamProxy playback fix</li>
+        </ul>
+        <div class="dl-meta">
+          <span id="meta-windows">Aura-Music-Windows-x64.exe • 151.1 MB</span>
+        </div>
+        <div class="dl-actions">
+          <a id="dl-windows" class="btn btn-primary" href="https://drive.usercontent.google.com/download?id=1sgSNaICDEGeh_6EZODE_0vsp6_rRP5iT&export=download&confirm=t" target="_blank" rel="noopener">
+            Download .exe
+          </a>
+          <div class="dl-sublinks">
+            <a id="drive-windows" href="https://drive.google.com/file/d/1sgSNaICDEGeh_6EZODE_0vsp6_rRP5iT/view?usp=sharing" target="_blank" rel="noopener">Drive Preview ↗</a>
+            <button type="button" class="btn btn-ghost btn-sm" data-copy-sha="windows">Copy SHA-256</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="panel download-card" data-platform="android">
+        <span class="rec-badge" hidden>Recommended</span>
+        <div class="dl-head">
+          <span class="dl-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M10 18h4"/></svg>
+          </span>
+          <div>
+            <h3>Android</h3>
+            <span class="dl-arch">Universal APK • <span id="ver-android">v2.1.9 (155)</span></span>
+          </div>
+        </div>
+        <ul class="spec-list">
+          <li>Synced lyrics, Listen Together &amp; track recognition</li>
+          <li>Direct in-app APK updater from markiv.site</li>
+        </ul>
+        <div class="dl-meta">
+          <span id="meta-android">Aura-Music-Android.apk • 23.3 MB</span>
+        </div>
+        <div class="dl-actions">
+          <a id="dl-android" class="btn btn-primary" href="https://drive.usercontent.google.com/download?id=1BKB-_Hy063GAnOHfNya-5QeKCdUbjyJ1&export=download&confirm=t" target="_blank" rel="noopener">
+            Download .apk
+          </a>
+          <div class="dl-sublinks">
+            <a id="drive-android" href="https://drive.google.com/file/d/1BKB-_Hy063GAnOHfNya-5QeKCdUbjyJ1/view?usp=sharing" target="_blank" rel="noopener">Drive Preview ↗</a>
+            <button type="button" class="btn btn-ghost btn-sm" data-copy-sha="android">Copy SHA-256</button>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <h2>Verify File Checksum</h2>
+          <p>Drop a downloaded installer below to check its SHA-256 locally in your browser.</p>
+        </div>
+        <button type="button" class="btn btn-secondary btn-sm" id="copy-manifest-url">Copy version.json URL</button>
+      </div>
+
+      <div class="panel verifier-box">
+        <div>
+          <div class="dropzone" id="sha-dropzone">
+            <p><strong>Drop file here</strong> or click to select (<code>.dmg</code>, <code>.exe</code>, <code>.apk</code>)</p>
+            <input type="file" id="sha-file-input" hidden />
+          </div>
+          <div id="sha-verify-result" class="verifier-result" hidden></div>
+        </div>
+
+        <div class="code-block">
+          <div class="code-block-head">
+            <span>version.json</span>
+            <a href="/version.json" target="_blank" rel="noopener" style="text-decoration:none;">Raw ↗</a>
+          </div>
+          <pre id="manifest-json-view">Loading...</pre>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer-mount"></footer>
+  <script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Vikram Bhardwaj | markiv.site</title>
+  <meta name="description" content="Contact Vikram Bhardwaj — creator of markiv.site, Aura Music, and Air Share Pro. Phone (+91 7309929051), email, GitHub, and message form." />
+  <meta name="theme-color" content="#0b0c0f" />
+  <link rel="icon" type="image/png" href="/assets/icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body data-page="about">
+  <header id="site-header-mount"></header>
+
+  <main class="main-content container">
+    <section class="page-header">
+      <h1 class="page-title">Contact</h1>
+      <p class="lead">
+        Reach <strong>Vikram Bhardwaj</strong> directly for app support, feedback, or collaborations. Based in Modinagar, Ghaziabad, India.
+      </p>
+    </section>
+
+    <section class="about-grid">
+      <div class="panel" style="padding:24px;">
+        <h2 style="font-size:1.35rem;">Vikram Bhardwaj</h2>
+        <p style="font-size:13.5px;color:var(--text-secondary);margin-top:6px;">
+          Creator of Aura Music (macOS, Windows, Android &amp; Web), Air Share Pro, and the markiv.site ecosystem.
+        </p>
+
+        <div class="contact-list">
+          <a class="contact-row" href="/portfolio">
+            <span>Portfolio</span>
+            <strong>Skills, Resume &amp; Certificates →</strong>
+          </a>
+          <a class="contact-row" href="/assets/portfolio/Vikram-Bhardwaj-Resume.pdf" target="_blank" rel="noopener">
+            <span>Resume PDF</span>
+            <strong>Vikram-Bhardwaj-Resume.pdf ↗</strong>
+          </a>
+          <a class="contact-row" href="tel:+917309929051">
+            <span>Mobile / WhatsApp</span>
+            <strong>+91 7309929051</strong>
+          </a>
+          <a class="contact-row" href="mailto:vikram.2872006@gmail.com">
+            <span>Email</span>
+            <strong>vikram.2872006@gmail.com</strong>
+          </a>
+          <a class="contact-row" href="https://github.com/vikrambhardwaj-28" target="_blank" rel="noopener noreferrer">
+            <span>GitHub</span>
+            <strong>vikrambhardwaj-28 ↗</strong>
+          </a>
+          <a class="contact-row" href="https://www.instagram.com/vikrm_bhardwaj?igsh=OWh4ZHprbW5rNTZv" target="_blank" rel="noopener noreferrer">
+            <span>Instagram</span>
+            <strong>@vikrm_bhardwaj ↗</strong>
+          </a>
+          <a class="contact-row" href="https://www.facebook.com/share/196jZuggxg/" target="_blank" rel="noopener noreferrer">
+            <span>Facebook</span>
+            <strong>Vikram Bhardwaj ↗</strong>
+          </a>
+        </div>
+      </div>
+
+      <div class="panel" style="padding:24px;">
+        <h2 style="font-size:1.35rem;margin-bottom:6px;">Send a Message</h2>
+        <p style="font-size:13.5px;color:var(--text-secondary);margin-bottom:16px;">
+          Send via Email, WhatsApp (<code>+91 7309929051</code>), or copy formatted text.
+        </p>
+
+        <form class="composer-form" id="contact-composer">
+          <div class="field-row">
+            <div class="field">
+              <label for="c-name">Name</label>
+              <input id="c-name" type="text" placeholder="Your name" required />
+            </div>
+            <div class="field">
+              <label for="c-platform">Platform / Site</label>
+              <select id="c-platform">
+                <option value="macOS (.dmg)">macOS (.dmg)</option>
+                <option value="Windows (.exe)">Windows (.exe)</option>
+                <option value="Android (.apk)">Android (.apk)</option>
+                <option value="aura-music.markiv.site">aura-music.markiv.site</option>
+                <option value="airshare-pro.markiv.site">airshare-pro.markiv.site</option>
+                <option value="rkgitm.markiv.site">rkgitm.markiv.site</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="c-topic">Topic</label>
+            <select id="c-topic">
+              <option value="Playback or Install Support">Playback or Install Support</option>
+              <option value="Feature Request">Feature Request</option>
+              <option value="Website Feedback">Website Feedback</option>
+              <option value="Collaboration">Collaboration</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="c-msg">Message</label>
+            <textarea id="c-msg" rows="4" placeholder="Write your message..." required></textarea>
+          </div>
+
+          <div style="display:flex;flex-wrap:wrap;gap:10px;padding-top:4px;">
+            <button type="submit" class="btn btn-primary">Send Email</button>
+            <button type="button" id="whatsapp-send-btn" class="btn btn-secondary">WhatsApp</button>
+            <button type="button" id="copy-message-btn" class="btn btn-ghost">Copy Text</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer-mount"></footer>
+  <script src="/app.js"></script>
+</body>
+</html>
